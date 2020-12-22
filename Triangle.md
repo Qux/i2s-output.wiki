@@ -2,6 +2,6 @@
 To be written
 
 ## Triangle wave with duty cycle
-![triangle wave](https://i.gyazo.com/8890d08442e8a648efc4636899f80a46.jpg)
+![triangle wave](https://i.gyazo.com/d4fb15c178660b16f8b74ee9d11fb8ff.jpg)
 
-![calculation](https://i.gyazo.com/4ac81a0907833ffd6d82ca0b50d1ab7e.jpg)
+![calculation](https://i.gyazo.com/2017dd88f1745ae5a070e104e7ef13d1.jpg)
