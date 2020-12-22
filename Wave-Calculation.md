@@ -1,3 +1,4 @@
+# Triangle
 ## Basic triangle wave
 To be written
 
