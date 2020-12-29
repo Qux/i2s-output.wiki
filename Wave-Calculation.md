@@ -4,8 +4,8 @@ To read equations clearly, set appearance into light.
 ## Basic triangle wave
 ![t_equation](https://latex.codecogs.com/gif.latex?\bg_white&space;t&space;=&space;-1&space;&plus;&space;2\frac{\theta}{2\pi})
 
-* θは 0≦θ≦2π なのでtは -1≦t≦1 の範囲ののこぎり波となる。
-* tの絶対値を取ると、 0≦|t|≦1 の三角波ができあがる。
+* `θ`は `0≦θ≦2π` なので`t`は `-1≦t≦1` の範囲ののこぎり波となる。
+* `t`の絶対値を取ると、 `0≦|t|≦1` の三角波ができあがる。
 * この三角波の振幅と振動中心を調整すると、フル振幅の三角波が完成。
 
 ## Triangle wave with duty cycle
