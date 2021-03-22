@@ -13,3 +13,8 @@ To read equations clearly, set appearance into light.
 ![triangle wave](https://i.gyazo.com/d4fb15c178660b16f8b74ee9d11fb8ff.jpg)
 
 ![calculation](https://i.gyazo.com/2017dd88f1745ae5a070e104e7ef13d1.jpg)
+
+# Sawtooth
+* `duty<0.5`のとき下り坂`、0.5≦duty`のとき上り坂。
+![duty < 0.5](https://i.gyazo.com/dd98d1b7d9cbd7e7c744e9dad1de367a.jpg)
+![0.5 ≦ duty](https://i.gyazo.com/7202486e8b7679ccf68131a6314ad3e4.jpg)
