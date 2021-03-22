@@ -14,6 +14,10 @@ To read equations clearly, set appearance into light.
 
 ![calculation](https://i.gyazo.com/2017dd88f1745ae5a070e104e7ef13d1.jpg)
 
+# Square
+* `phase`と`duty * TWO_PI`の大小を比較して、duty比のある矩形波となる。
+![Square](https://i.gyazo.com/05bb66b002010dd5e8ebb39405f15d07.jpg)
+
 # Sawtooth
 * `duty<0.5`のとき下り坂`、0.5≦duty`のとき上り坂。
 ![duty < 0.5](https://i.gyazo.com/dd98d1b7d9cbd7e7c744e9dad1de367a.jpg)
